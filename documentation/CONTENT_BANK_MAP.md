@@ -83,7 +83,7 @@ Open to anyone enrolled in a CELPIP course (`includes/protected_reading_resource
 | Academic Diagnostic — `resources/mock_tests/ielts_aca_diagnostic.php` | `IELTS_ACA_DIAGNOSTIC` (`IELTS_ACA_DIAG_*`) | Listening Part 1 is the same recording as Full Mock 1's (GT); Reading/Writing original (063-065) | Crash c1; 2Mo c2; 3Mo c2 |
 | Listening question formats quiz — `ielts_listening_formats_sample.php` | `IELTS_QUIZ_L_FORMATS` | Original SLS content | Crash c5; 2Mo c5; 3Mo c5 |
 | Listening Practice Tests 1-2 | `IELTS_PT_L_001`, `_002` | Shared with General Training (above) | PT1: Crash c2, 2Mo c3, 3Mo c3 · PT2: 2Mo c6, 3Mo c6 |
-| Listening Practice Tests 3-4 — `ielts_listening_003/004.php` | `IELTS_PT_L_003`, `_004` | Cambridge IELTS 17 Academic, Tests 1-2 Listening (140) | PT3: IELTS General 3Mo c23. Academic's "Listening Test 3/4" items are still Coming Soon; wiring them to these is safe (different students) |
+| Listening Practice Tests 3-4 — `ielts_listening_003/004.php` | `IELTS_PT_L_003`, `_004` | Cambridge IELTS 17 Academic, Tests 1-2 Listening (140) | PT3: IELTS General 3Mo c23; Academic 2Mo c12, 3Mo c15 · PT4: Academic 3Mo c18 (academy-laravel migration `2026_12_04_212643_link_ielts_academic_listening_tests_3_and_4`, 2026-12-04; different students from IELTS General, so no one sits PT3 twice) |
 | Reading Test 1 — `ielts_reading_academic_c17_t1.php` | `IELTS_PT_R_ACA_C17T1` | Cambridge IELTS 17 Academic, Test 1 (135) | Set 1: Crash c3; 2Mo c3; 3Mo c3 |
 | Reading Test 2 — `ielts_reading_academic_002.php` | `IELTS_PT_R_ACA_002` | Cambridge IELTS 17 Academic, Test 2 (133) | 2Mo c7; 3Mo c7 |
 | Reading Test 3 — `ielts_reading_academic_c17_t3.php` | `IELTS_PT_R_ACA_C17T3` | Cambridge IELTS 17 Academic, Test 3 (135) | 2Mo c13; 3Mo c13 |
